@@ -4,7 +4,7 @@ const app = express();
 const VERSION = process.env.APP_VERSION || 'dev';
 
 app.get('/', (req, res) => {
-res.json({ message: 'Bonjour depuis Azure ! (modifié via PR)', version: VERSION });
+  res.json({ message: 'Bonjour depuis Azure ! (version 2)', version: VERSION });
 });
 
 app.get('/health', (req, res) => {
