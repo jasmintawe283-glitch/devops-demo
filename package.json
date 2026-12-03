@@ -1,6 +1,6 @@
 {
   "name": "devops-demo",
-  "version": "2.0.0",
+  "version": "1.0.0",
   "description": "Application de démonstration pour le cours d'introduction au DevOps (GitHub + Azure)",
   "private": true,
   "main": "src/server.js",
